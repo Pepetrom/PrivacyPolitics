@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy</title>
+  <title>Privacy Policy &amp; Terms of Service — Geometric King</title>
   <style>
     :root {
       --bg: #0f172a;
@@ -47,7 +47,7 @@
       gap: 1rem;
       border-bottom: 1px solid var(--border);
       padding-bottom: 1.5rem;
-      margin-bottom: 2rem;
+      margin-bottom: 1.5rem;
     }
 
     h1 {
@@ -92,6 +92,38 @@
       border-color: var(--accent);
       color: var(--accent);
       background: rgba(56, 189, 248, 0.1);
+    }
+
+    .doc-tabs {
+      display: flex;
+      gap: 0.75rem;
+      margin-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 0.6rem 1.2rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn.active {
+      border-color: var(--gold);
+      color: var(--gold);
+      background: rgba(250, 204, 21, 0.1);
+    }
+
+    .tab-btn:hover:not(.active) {
+      border-color: var(--accent);
+      color: var(--text);
     }
 
     h2 {
@@ -161,7 +193,7 @@
   <main class="container">
     <header>
       <div>
-        <div class="badge">&#9813; Game</div>
+        <div class="badge">&#9813; Geometric King</div>
         <h1 id="page-title">Privacy Policy</h1>
         <div class="updated" id="page-updated">Last updated: November 20, 2026</div>
       </div>
@@ -171,10 +203,17 @@
       </div>
     </header>
 
-    <!-- ENGLISH VERSION -->
-    <section id="content-en">
+    <nav class="doc-tabs">
+      <button class="tab-btn active" id="tab-privacy" onclick="setDoc('privacy')">Privacy Policy</button>
+      <button class="tab-btn" id="tab-terms" onclick="setDoc('terms')">Terms of Service</button>
+    </nav>
+
+    <!-- =================================================================== -->
+    <!-- PRIVACY POLICY - ENGLISH                                            -->
+    <!-- =================================================================== -->
+    <section id="privacy-en">
       <p>
-        Your privacy is important to us. This Privacy Policy describes how <strong>Pedro Henrique Silva Vieira</strong> ("we," "us," or "our") collects, uses, stores, and shares information when you play <strong>Our Game</strong> ("Application") on Android devices.
+        Your privacy is important to us. This Privacy Policy describes how <strong>Pedro Henrique Silva Vieira</strong> ("we," "us," or "our") collects, uses, stores, and shares information when you play <strong>Geometric King</strong> ("Application") on Android devices.
       </p>
       <p>
         By downloading, installing, or playing the Application, you agree to the terms outlined in this Privacy Policy.
@@ -240,10 +279,12 @@
       </div>
     </section>
 
-    <!-- PORTUGUESE VERSION -->
-    <section id="content-pt" class="hidden">
+    <!-- =================================================================== -->
+    <!-- PRIVACY POLICY - PORTUGUESE                                         -->
+    <!-- =================================================================== -->
+    <section id="privacy-pt" class="hidden">
       <p>
-        A sua privacidade é importante para nós. Esta Política de Privacidade descreve como <strong>Pedro Henrique Silva Vieira</strong> ("nós", "nosso") coleta, usa, armazena e compartilha informações quando você joga <strong>Our Game</strong> ("Aplicativo") em dispositivos Android.
+        A sua privacidade é importante para nós. Esta Política de Privacidade descreve como <strong>Pedro Henrique Silva Vieira</strong> ("nós", "nosso") coleta, usa, armazena e compartilha informações quando você joga <strong>Geometric King</strong> ("Aplicativo") em dispositivos Android.
       </p>
       <p>
         Ao baixar, instalar ou jogar o Aplicativo, você concorda com os termos descritos nesta Política de Privacidade.
@@ -309,38 +350,212 @@
       </div>
     </section>
 
+    <!-- =================================================================== -->
+    <!-- TERMS OF SERVICE - ENGLISH                                          -->
+    <!-- =================================================================== -->
+    <section id="terms-en" class="hidden">
+      <p>
+        Welcome to <strong>Geometric King</strong>! These Terms of Service ("Terms") govern your access to and use of the mobile game <strong>Geometric King</strong> ("Application"), developed and published by <strong>Pedro Henrique Silva Vieira</strong> ("we," "us," or "our").
+      </p>
+      <p>
+        By downloading, installing, or playing the Application, you agree to be bound by these Terms. If you do not agree, please do not use the Application.
+      </p>
+
+      <h2>1. License to Use</h2>
+      <p>
+        Subject to your compliance with these Terms, we grant you a personal, non-exclusive, non-transferable, revocable, limited license to download, install, and play the Application on an Android device owned or controlled by you solely for your personal, non-commercial entertainment purposes.
+      </p>
+
+      <h2>2. User Conduct and Restrictions</h2>
+      <p>When using the Application, you agree that you will not:</p>
+      <ul>
+        <li>Modify, reverse engineer, decompile, disassemble, or attempt to extract the source code or encrypted save files of the Application.</li>
+        <li>Use cheats, automation software (bots), hacks, mods, or any unauthorized third-party software designed to alter gameplay, currency, or progression.</li>
+        <li>Exploit bugs, glitches, or game mechanics to gain an unfair advantage or bypass monetization systems.</li>
+        <li>Use the Application for any unlawful purpose or in violation of Google Play Store policies.</li>
+      </ul>
+
+      <h2>3. Virtual Items and In-App Purchases (IAP)</h2>
+      <p>
+        The Application is free-to-play and may offer optional virtual goods (such as ad removal, universal fragments, cosmetic skins, or in-game currencies) purchasable with real money through the <strong>Google Play Store</strong>:
+      </p>
+      <ul>
+        <li><strong>Limited License to Virtual Goods:</strong> Virtual items and currencies have no real-world monetary value, cannot be redeemed for cash, and cannot be transferred or sold outside the Application.</li>
+        <li><strong>Payment and Refunds:</strong> All purchases are processed by Google Play Billing and are subject to Google Play's payment and refund policies. Once digital content is delivered, purchases are generally final and non-refundable except as required by applicable law or Google Play policies.</li>
+        <li><strong>Game Balancing:</strong> We reserve the right to modify, rebalance, or update virtual items, drop rates, and game mechanics at any time to maintain a fair and enjoyable experience.</li>
+      </ul>
+
+      <h2>4. Advertisements</h2>
+      <p>
+        The Application displays third-party advertisements (including optional rewarded videos and interstitial ads). By using the free version of the Application, you consent to the display of such advertisements. Availability of rewarded ads depends on network connectivity and ad inventory from third-party networks.
+      </p>
+
+      <h2>5. Local Save Data Responsibility</h2>
+      <p>
+        Your game progress is stored locally on your device. While we strive to ensure data integrity, we are not responsible for any loss of game progress, items, or virtual currency resulting from device failure, operating system updates, clearing app cache/storage, or uninstalling the Application.
+      </p>
+
+      <h2>6. Intellectual Property</h2>
+      <p>
+        All rights, title, and interest in and to the Application — including its code, procedural geometric designs, game mechanics, audio, text, and trademarks — are owned by <strong>Pedro Henrique Silva Vieira</strong> and are protected by copyright and intellectual property laws.
+      </p>
+
+      <h2>7. Disclaimer of Warranties &amp; Limitation of Liability</h2>
+      <p>
+        The Application is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind, express or implied. To the maximum extent permitted by applicable law, <strong>Pedro Henrique Silva Vieira</strong> shall not be liable for any indirect, incidental, consequential, or punitive damages arising out of your use of or inability to use the Application.
+      </p>
+
+      <h2>8. Changes to These Terms</h2>
+      <p>
+        We reserve the right to update or modify these Terms at any time. Continued use of the Application after changes are posted constitutes your acceptance of the revised Terms.
+      </p>
+
+      <h2>9. Governing Law &amp; Contact</h2>
+      <p>
+        These Terms shall be governed by and construed in accordance with the laws of the Federative Republic of Brazil. For questions or support regarding these Terms, please contact:
+      </p>
+      <div class="contact-box">
+        <p style="margin-bottom: 0.35rem;"><strong>Developer / Studio:</strong> Pedro Henrique Silva Vieira</p>
+        <p style="margin-bottom: 0;"><strong>Support Email:</strong> <a href="mailto:pedrohsvnegocios@gmail.com">pedrohsvnegocios@gmail.com</a></p>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- TERMS OF SERVICE - PORTUGUESE                                       -->
+    <!-- =================================================================== -->
+    <section id="terms-pt" class="hidden">
+      <p>
+        Bem-vindo ao <strong>Geometric King</strong>! Estes Termos de Serviço ("Termos") regem o seu acesso e uso do jogo mobile <strong>Geometric King</strong> ("Aplicativo"), desenvolvido e publicado por <strong>Pedro Henrique Silva Vieira</strong> ("nós", "nosso").
+      </p>
+      <p>
+        Ao baixar, instalar ou jogar o Aplicativo, você concorda em cumprir estes Termos. Caso não concorde, por favor, não utilize o Aplicativo.
+      </p>
+
+      <h2>1. Licença de Uso</h2>
+      <p>
+        Sujeito ao cumprimento destes Termos, concedemos a você uma licença pessoal, não exclusiva, intransferível, revogável e limitada para baixar, instalar e jogar o Aplicativo em um dispositivo Android de sua propriedade ou controle, exclusivamente para fins de entretenimento pessoal e não comercial.
+      </p>
+
+      <h2>2. Conduta do Usuário e Restrições</h2>
+      <p>Ao utilizar o Aplicativo, você concorda que não irá:</p>
+      <ul>
+        <li>Modificar, realizar engenharia reversa, descompilar, desmontar ou tentar extrair o código-fonte ou os arquivos de salvamento criptografados do Aplicativo.</li>
+        <li>Utilizar trapaças (cheats), softwares de automação (bots), hacks, modificações não autorizadas ou ferramentas de terceiros destinadas a alterar a jogabilidade, moedas ou progressão.</li>
+        <li>Explorar falhas (bugs/glitches) ou mecânicas do jogo para obter vantagens indevidas ou contornar sistemas de monetização.</li>
+        <li>Utilizar o Aplicativo para qualquer finalidade ilegal ou em violação às políticas da Google Play Store.</li>
+      </ul>
+
+      <h2>3. Itens Virtuais e Compras no Aplicativo (IAP)</h2>
+      <p>
+        O Aplicativo é gratuito para jogar (Free-to-Play) e pode oferecer bens digitais opcionais (como remoção de anúncios, fragmentos universais, skins geométricas ou moedas virtuais) adquiríveis com dinheiro real através da <strong>Google Play Store</strong>:
+      </p>
+      <ul>
+        <li><strong>Licença Limitada sobre Bens Virtuais:</strong> Itens virtuais e moedas do jogo não possuem valor monetário no mundo real, não podem ser trocados por dinheiro e não podem ser transferidos ou vendidos fora do Aplicativo.</li>
+        <li><strong>Pagamentos e Reembolsos:</strong> Todas as transações são processadas pelo Google Play Billing e estão sujeitas às políticas de pagamento e reembolso do Google Play. Após a entrega do conteúdo digital, as compras são consideradas finais e não reembolsáveis, exceto conforme exigido pelo Código de Defesa do Consumidor ou pelas políticas do Google Play.</li>
+        <li><strong>Balanceamento do Jogo:</strong> Reservamo-nos o direito de modificar, rebalancear ou atualizar atributos de itens virtuais, taxas de drop e mecânicas a qualquer momento para manter uma experiência justa e divertida.</li>
+      </ul>
+
+      <h2>4. Anúncios</h2>
+      <p>
+        O Aplicativo exibe anúncios de terceiros (incluindo vídeos recompensados opcionais e anúncios intersticiais). Ao utilizar a versão gratuita do Aplicativo, você concorda com a exibição desses anúncios. A disponibilidade de anúncios recompensados depende da conexão com a internet e do inventário das redes de publicidade parceiras.
+      </p>
+
+      <h2>5. Responsabilidade pelo Salvamento Local</h2>
+      <p>
+        O seu progresso no jogo é armazenado localmente no seu dispositivo. Embora nos esforcemos para garantir a integridade dos dados, não nos responsabilizamos por qualquer perda de progresso, itens ou moedas virtuais resultante de defeitos no aparelho, atualizações do sistema operacional, limpeza do cache/armazenamento do aplicativo ou desinstalação do Aplicativo.
+      </p>
+
+      <h2>6. Propriedade Intelectual</h2>
+      <p>
+        Todos os direitos, títulos e interesses relativos ao Aplicativo — incluindo seu código, designs geométricos procedurais, mecânicas de jogo, áudio, textos e marcas — pertencem a <strong>Pedro Henrique Silva Vieira</strong> e são protegidos pelas leis de direitos autorais e propriedade intelectual.
+      </p>
+
+      <h2>7. Isenção de Garantias e Limitação de Responsabilidade</h2>
+      <p>
+        O Aplicativo é fornecido "COMO ESTÁ" ("AS IS") e "CONFORME DISPONÍVEL", sem garantias de qualquer tipo, expressas ou implícitas. Na extensão máxima permitida pela legislação aplicável, <strong>Pedro Henrique Silva Vieira</strong> não será responsável por quaisquer danos indiretos, incidentais ou consequenciais decorrentes do uso ou da incapacidade de uso do Aplicativo.
+      </p>
+
+      <h2>8. Alterações nestes Termos</h2>
+      <p>
+        Reservamo-nos o direito de atualizar ou modificar estes Termos a qualquer momento. O uso contínuo do Aplicativo após a publicação das alterações constitui a sua aceitação dos Termos revisados.
+      </p>
+
+      <h2>9. Legislação Aplicável e Contato</h2>
+      <p>
+        Estes Termos são regidos e interpretados de acordo com as leis da República Federativa do Brasil. Para dúvidas ou suporte relacionado a estes Termos, entre em contato:
+      </p>
+      <div class="contact-box">
+        <p style="margin-bottom: 0.35rem;"><strong>Desenvolvedor / Estúdio:</strong> Pedro Henrique Silva Vieira</p>
+        <p style="margin-bottom: 0;"><strong>E-mail de Suporte:</strong> <a href="mailto:pedrohsvnegocios@gmail.com">pedrohsvnegocios@gmail.com</a></p>
+      </div>
+    </section>
+
     <footer>
       &copy; 2026 Pedro Henrique Silva Vieira. All rights reserved.
     </footer>
   </main>
 
   <script>
-    function setLang(lang) {
-      const enSection = document.getElementById('content-en');
-      const ptSection = document.getElementById('content-pt');
-      const btnEn = document.getElementById('btn-en');
-      const btnPt = document.getElementById('btn-pt');
+    let currentLang = 'en';
+    let currentDoc = 'privacy';
+
+    function updateUI() {
+      // Hide all sections
+      document.getElementById('privacy-en').classList.add('hidden');
+      document.getElementById('privacy-pt').classList.add('hidden');
+      document.getElementById('terms-en').classList.add('hidden');
+      document.getElementById('terms-pt').classList.add('hidden');
+
+      // Show active section
+      document.getElementById(`${currentDoc}-${currentLang}`).classList.remove('hidden');
+
+      // Update language buttons
+      document.getElementById('btn-en').classList.toggle('active', currentLang === 'en');
+      document.getElementById('btn-pt').classList.toggle('active', currentLang === 'pt');
+
+      // Update document tab buttons
+      const tabPrivacy = document.getElementById('tab-privacy');
+      const tabTerms = document.getElementById('tab-terms');
+      tabPrivacy.classList.toggle('active', currentDoc === 'privacy');
+      tabTerms.classList.toggle('active', currentDoc === 'terms');
+
       const title = document.getElementById('page-title');
       const updated = document.getElementById('page-updated');
 
-      if (lang === 'pt') {
-        enSection.classList.add('hidden');
-        ptSection.classList.remove('hidden');
-        btnPt.classList.add('active');
-        btnEn.classList.remove('active');
-        title.textContent = 'Política de Privacidade';
-        updated.textContent = 'Última atualização: 20 de novembro de 2026';
+      if (currentLang === 'pt') {
         document.documentElement.lang = 'pt-BR';
+        tabPrivacy.textContent = 'Política de Privacidade';
+        tabTerms.textContent = 'Termos de Serviço';
+        title.textContent = currentDoc === 'privacy' ? 'Política de Privacidade' : 'Termos de Serviço';
+        updated.textContent = 'Última atualização: 20 de novembro de 2026';
       } else {
-        ptSection.classList.add('hidden');
-        enSection.classList.remove('hidden');
-        btnEn.classList.add('active');
-        btnPt.classList.remove('active');
-        title.textContent = 'Privacy Policy';
-        updated.textContent = 'Last updated: November 20, 2026';
         document.documentElement.lang = 'en';
+        tabPrivacy.textContent = 'Privacy Policy';
+        tabTerms.textContent = 'Terms of Service';
+        title.textContent = currentDoc === 'privacy' ? 'Privacy Policy' : 'Terms of Service';
+        updated.textContent = 'Last updated: November 20, 2026';
       }
     }
+
+    function setLang(lang) {
+      currentLang = lang;
+      updateUI();
+    }
+
+    function setDoc(doc) {
+      currentDoc = doc;
+      updateUI();
+      // Update URL hash so direct links to #terms work cleanly
+      history.replaceState(null, '', '#' + doc);
+    }
+
+    // Support direct linking via URL hash (e.g., index.html#terms)
+    window.addEventListener('DOMContentLoaded', () => {
+      if (window.location.hash === '#terms') {
+        currentDoc = 'terms';
+      }
+      updateUI();
+    });
   </script>
 </body>
 </html>
