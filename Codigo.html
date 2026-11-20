@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --gold: #facc15;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.5rem;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 1rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      font-size: 1.85rem;
+      color: #ffffff;
+      letter-spacing: 0.5px;
+    }
+
+    .badge {
+      display: inline-block;
+      color: var(--gold);
+      font-weight: 600;
+      font-size: 0.9rem;
+      margin-top: 0.25rem;
+    }
+
+    .updated {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 0.35rem;
+    }
+
+    .lang-switch {
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    .lang-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 0.4rem 0.85rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.85rem;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active,
+    .lang-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.1);
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      color: var(--accent);
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+    }
+
+    ul {
+      margin-left: 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    li {
+      margin-bottom: 0.6rem;
+    }
+
+    strong {
+      color: #ffffff;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-box {
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+      margin-top: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 2.5rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 1.5rem;
+      }
+      h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="container">
+    <header>
+      <div>
+        <div class="badge">&#9813; Game</div>
+        <h1 id="page-title">Privacy Policy</h1>
+        <div class="updated" id="page-updated">Last updated: November 20, 2026</div>
+      </div>
+      <div class="lang-switch">
+        <button class="lang-btn active" id="btn-en" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" id="btn-pt" onclick="setLang('pt')">PT-BR</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH VERSION -->
+    <section id="content-en">
+      <p>
+        Your privacy is important to us. This Privacy Policy describes how <strong>Pedro Henrique Silva Vieira</strong> ("we," "us," or "our") collects, uses, stores, and shares information when you play <strong>Our Game</strong> ("Application") on Android devices.
+      </p>
+      <p>
+        By downloading, installing, or playing the Application, you agree to the terms outlined in this Privacy Policy.
+      </p>
+
+      <h2>1. Information We Collect</h2>
+      <p>
+        The Application is designed to operate primarily offline, storing your game progress locally on your device. However, due to the integration of third-party services (monetization, performance analytics, and app distribution), certain information may be collected automatically:
+      </p>
+      <ul>
+        <li><strong>Locally Stored Device Data:</strong> Wave progress, item inventory, forge levels, virtual currencies, sound settings, and high scores are saved locally on your device's internal storage. We do not have direct access to these files on external servers.</li>
+        <li><strong>Advertising and Device Identifiers:</strong> To display rewarded and interstitial advertisements, our advertising partners may collect your <strong>Google Advertising ID (AAID/GAID)</strong>, approximate IP address (for country/region-level geolocation), device model, Android operating system version, and device language.</li>
+        <li><strong>In-App Purchase (IAP) Data:</strong> If you make in-app purchases (such as ad removal or resource packs), all financial transactions are processed exclusively by the <strong>Google Play Store</strong>. We only receive an anonymous technical receipt to unlock the purchased content in the game; we never have access to your credit card details or banking information.</li>
+        <li><strong>Diagnostics and Crash Logs:</strong> Anonymous technical data regarding crashes, frame rates (FPS), and runtime errors may be collected by Google Play Services to help us fix bugs and improve game stability.</li>
+      </ul>
+
+      <h2>2. How We Use Information</h2>
+      <p>The collected information is used strictly to:</p>
+      <ul>
+        <li>Operate, maintain, and improve the gameplay and performance of the Application.</li>
+        <li>Serve advertisements (including optional rewarded ads in exchange for in-game benefits).</li>
+        <li>Validate and deliver in-app purchases.</li>
+        <li>Diagnose technical issues, prevent fraud, and ensure the security of the Application.</li>
+      </ul>
+
+      <h2>3. Third-Party Services and Data Sharing</h2>
+      <p>
+        We do not sell, rent, or trade your personal data. The Application uses third-party SDKs and services that have their own privacy policies governing how they handle collected data:
+      </p>
+      <ul>
+        <li><strong>Google Play Services &amp; Google Play Billing</strong> (Distribution and purchase processing): <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+        <li><strong>Google AdMob</strong> (Advertisement delivery): <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">https://support.google.com/admob/answer/6128543</a></li>
+        <li><strong>Godot Engine</strong> (Game engine used for development): <a href="https://godotengine.org/privacy-policy" target="_blank" rel="noopener noreferrer">https://godotengine.org/privacy-policy</a></li>
+      </ul>
+
+      <h2>4. Your Privacy Rights and Controls (LGPD / GDPR)</h2>
+      <p>
+        In accordance with applicable data protection regulations (including Brazil's LGPD and the EU's GDPR), you have control over your data:
+      </p>
+      <ul>
+        <li><strong>Reset or Opt-Out of Personalized Ads:</strong> You can reset your Advertising ID or opt out of personalized advertising at any time in your Android device settings under: <em>Settings &gt; Google &gt; Ads</em>.</li>
+        <li><strong>Deletion of Local Data:</strong> Because your game progress is stored locally on your device, you can erase all game data at any time by clearing the Application's storage in your Android settings or by uninstalling the Application.</li>
+        <li><strong>Information Requests:</strong> If you have questions regarding any processed data, please contact us via the email address provided in Section 7.</li>
+      </ul>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        The Application is not intended for children under the age of 13 (or the equivalent minimum age in your jurisdiction). We do not knowingly collect personally identifiable information from children. If you are a parent or guardian and believe your child has provided us with personal data, please contact us so we can take appropriate action.
+      </p>
+
+      <h2>6. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect changes in game features or Google Play Store legal requirements. We encourage you to review this page periodically. The "Last updated" date at the top of this document indicates when it was most recently revised.
+      </p>
+
+      <h2>7. Contact Us</h2>
+      <p>
+        If you have any questions, suggestions, or requests regarding this Privacy Policy, please contact the developer:
+      </p>
+      <div class="contact-box">
+        <p style="margin-bottom: 0.35rem;"><strong>Developer / Studio:</strong> Pedro Henrique Silva Vieira</p>
+        <p style="margin-bottom: 0;"><strong>Support Email:</strong> <a href="mailto:pedrohsvnegocios@gmail.com">pedrohsvnegocios@gmail.com</a></p>
+      </div>
+    </section>
+
+    <!-- PORTUGUESE VERSION -->
+    <section id="content-pt" class="hidden">
+      <p>
+        A sua privacidade é importante para nós. Esta Política de Privacidade descreve como <strong>Pedro Henrique Silva Vieira</strong> ("nós", "nosso") coleta, usa, armazena e compartilha informações quando você joga <strong>Our Game</strong> ("Aplicativo") em dispositivos Android.
+      </p>
+      <p>
+        Ao baixar, instalar ou jogar o Aplicativo, você concorda com os termos descritos nesta Política de Privacidade.
+      </p>
+
+      <h2>1. Informações que Coletamos</h2>
+      <p>
+        O Aplicativo foi desenvolvido para funcionar prioritariamente de forma offline, armazenando seu progresso localmente no seu dispositivo. No entanto, devido à integração com serviços de terceiros (monetização, análise de desempenho e loja de aplicativos), determinadas informações podem ser coletadas automaticamente:
+      </p>
+      <ul>
+        <li><strong>Dados Armazenados Localmente no Dispositivo:</strong> Progresso nas waves, inventário de itens, níveis de forja, moedas virtuais, configurações de som e recordes são salvos localmente na memória do seu aparelho. Nós não temos acesso direto a esses arquivos em servidores externos.</li>
+        <li><strong>Identificadores de Publicidade e Dispositivo:</strong> Para exibir anúncios recompensados e intersticiais, nossos parceiros de publicidade podem coletar o <strong>ID de Publicidade do Google (AAID/GAID)</strong>, endereço IP aproximado (para geolocalização a nível de país/região), modelo do dispositivo, versão do sistema operacional Android e idioma.</li>
+        <li><strong>Dados de Compras no Aplicativo (In-App Purchases):</strong> Caso você realize compras (como remoção de anúncios ou pacotes de recursos), toda a transação financeira é processada exclusivamente pela <strong>Google Play Store</strong>. Nós recebemos apenas um comprovante técnico anônimo da transação para liberar o benefício dentro do jogo; nunca temos acesso aos dados do seu cartão de crédito ou informações bancárias.</li>
+        <li><strong>Dados de Diagnóstico e Falhas (Crash Logs):</strong> Informações técnicas anônimas sobre travamentos, taxa de quadros (FPS) e erros de execução podem ser coletadas pelo Google Play Services para nos ajudar a corrigir bugs e melhorar a estabilidade do jogo.</li>
+      </ul>
+
+      <h2>2. Como Usamos as Informações</h2>
+      <p>As informações coletadas são utilizadas exclusivamente para:</p>
+      <ul>
+        <li>Operar, manter e melhorar a jogabilidade e a performance do Aplicativo.</li>
+        <li>Exibir anúncios (incluindo anúncios opcionais em troca de recompensas no jogo).</li>
+        <li>Validar e entregar compras realizadas dentro do aplicativo.</li>
+        <li>Diagnosticar falhas técnicas, prevenir fraudes e garantir a segurança do Aplicativo.</li>
+      </ul>
+
+      <h2>3. Serviços de Terceiros e Compartilhamento de Dados</h2>
+      <p>
+        Não vendemos, alugamos ou comercializamos seus dados pessoais. O Aplicativo utiliza SDKs e serviços de terceiros que possuem suas próprias políticas de privacidade e governam o tratamento dos dados coletados por eles:
+      </p>
+      <ul>
+        <li><strong>Google Play Services &amp; Google Play Billing</strong> (Distribuição e processamento de compras): <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+        <li><strong>Google AdMob</strong> (Exibição de anúncios): <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">https://support.google.com/admob/answer/6128543</a></li>
+        <li><strong>Godot Engine</strong> (Motor gráfico utilizado no desenvolvimento): <a href="https://godotengine.org/privacy-policy" target="_blank" rel="noopener noreferrer">https://godotengine.org/privacy-policy</a></li>
+      </ul>
+
+      <h2>4. Seus Direitos e Controle de Privacidade (LGPD / GDPR)</h2>
+      <p>
+        De acordo com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 - LGPD) e regulamentos internacionais aplicáveis, você possui controle sobre seus dados:
+      </p>
+      <ul>
+        <li><strong>Redefinir ou Desativar Anúncios Personalizados:</strong> Você pode redefinir seu ID de Publicidade ou desativar a personalização de anúncios a qualquer momento nas configurações do seu dispositivo Android em: <em>Configurações &gt; Google &gt; Anúncios</em>.</li>
+        <li><strong>Exclusão de Dados Locais:</strong> Como o progresso do jogo é armazenado localmente no seu aparelho, você pode apagar todos os dados de jogo a qualquer momento limpando o armazenamento do aplicativo nas configurações do Android ou desinstalando o Aplicativo.</li>
+        <li><strong>Solicitação de Informações:</strong> Caso tenha dúvidas sobre quaisquer dados processados, entre em contato conosco pelo e-mail informado na seção 7.</li>
+      </ul>
+
+      <h2>5. Privacidade de Crianças</h2>
+      <p>
+        O Aplicativo não é direcionado a crianças menores de 13 anos (ou a idade mínima equivalente na sua jurisdição). Não coletamos intencionalmente informações pessoalmente identificáveis de crianças. Caso você seja pai, mãe ou responsável e acredite que seu filho nos forneceu dados pessoais, entre em contato conosco para que possamos tomar as providências cabíveis.
+      </p>
+
+      <h2>6. Alterações nesta Política de Privacidade</h2>
+      <p>
+        Podemos atualizar esta Política de Privacidade periodicamente para refletir mudanças nos recursos do jogo ou exigências legais da Google Play Store. Recomendamos que você revise esta página regularmente. A data da última atualização estará sempre indicada no topo deste documento.
+      </p>
+
+      <h2>7. Contato</h2>
+      <p>
+        Se você tiver dúvidas, sugestões ou solicitações relacionadas a esta Política de Privacidade, entre em contato com o desenvolvedor:
+      </p>
+      <div class="contact-box">
+        <p style="margin-bottom: 0.35rem;"><strong>Desenvolvedor / Estúdio:</strong> Pedro Henrique Silva Vieira</p>
+        <p style="margin-bottom: 0;"><strong>E-mail de Suporte:</strong> <a href="mailto:pedrohsvnegocios@gmail.com">pedrohsvnegocios@gmail.com</a></p>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Pedro Henrique Silva Vieira. All rights reserved.
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      const enSection = document.getElementById('content-en');
+      const ptSection = document.getElementById('content-pt');
+      const btnEn = document.getElementById('btn-en');
+      const btnPt = document.getElementById('btn-pt');
+      const title = document.getElementById('page-title');
+      const updated = document.getElementById('page-updated');
+
+      if (lang === 'pt') {
+        enSection.classList.add('hidden');
+        ptSection.classList.remove('hidden');
+        btnPt.classList.add('active');
+        btnEn.classList.remove('active');
+        title.textContent = 'Política de Privacidade';
+        updated.textContent = 'Última atualização: 20 de novembro de 2026';
+        document.documentElement.lang = 'pt-BR';
+      } else {
+        ptSection.classList.add('hidden');
+        enSection.classList.remove('hidden');
+        btnEn.classList.add('active');
+        btnPt.classList.remove('active');
+        title.textContent = 'Privacy Policy';
+        updated.textContent = 'Last updated: November 20, 2026';
+        document.documentElement.lang = 'en';
+      }
+    }
+  </script>
+</body>
+</html>
